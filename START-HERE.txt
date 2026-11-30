@@ -1,0 +1,9 @@
+NEXA — START HERE
+
+1. Extract this entire Nexa folder.
+2. Double-click index.html to open the app in your browser.
+3. The latest emoji picker changes are already included in index.html.
+4. To put the project in your GitHub repository, upload the CONTENTS of this folder to the repository ROOT. index.html must be directly in the repository root for GitHub Pages.
+5. README.md explains the project. docs/IMPLEMENTATION_STATUS.md explains what is and is not connected.
+
+Note: The backend SQL is a draft planning file only. The static app does not connect to it.
